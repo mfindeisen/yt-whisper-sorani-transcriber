@@ -2,6 +2,8 @@
 
 A Flask web application that downloads YouTube videos, transcribes the audio track with Whisper (Sorani/Central Kurdish, ckb), and displays the text with clickable timestamps.
 
+![Screenshot](Screenshot.png)
+
 ## Features
 
 - Enter YouTube video URL
